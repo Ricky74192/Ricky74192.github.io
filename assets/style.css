@@ -187,19 +187,15 @@ h1.name .cn {
   background: var(--accent-soft);
 }
 
-.badge-initials {
+.badge-photo {
   width: 176px;
   height: 176px;
   border-radius: 50%;
-  display: grid;
-  place-items: center;
-  background: var(--accent-soft);
+  object-fit: cover;
+  object-position: 50% 42%;
+  display: block;
   border: 1px solid var(--rule);
-  font-family: var(--serif);
-  font-size: 54px;
-  letter-spacing: .02em;
-  color: var(--accent);
-  user-select: none;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .05);
 }
 
 /* ---------------- layout ---------------- */
@@ -463,17 +459,18 @@ footer .wrap {
   aside .side-block { margin-bottom: 26px; }
   .hero { padding-block: 40px 30px; }
   .hero-grid { grid-template-columns: 1fr; }
-  .badge-initials {
-    width: 84px; height: 84px;
-    font-size: 26px;
+  .badge-photo {
+    width: 96px; height: 96px;
     order: -1;
-    margin-bottom: 4px;
+    margin-bottom: 2px;
   }
 }
 
 @media (max-width: 520px) {
   .wrap { padding: 0 20px; }
-  .badge-initials { display: none; }
+  .badge-photo { width: 84px; height: 84px; }
+  .hero { padding-block: 30px 34px; }
+  .hero-links a { font-size: 12.5px; padding: 5px 10px; }
   .header-inner { padding-block: 13px 11px; }
   nav.top { gap: 14px; font-size: 13px; }
   ul.news li, ul.plain li {
