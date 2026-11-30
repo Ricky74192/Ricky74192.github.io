@@ -133,42 +133,6 @@ h1 .cn {
   border: 1px solid var(--rule);
 }
 
-/* ---------- theme toggle ---------- */
-
-.theme-toggle {
-  position: fixed;
-  top: 20px;
-  right: 22px;
-  width: 40px;
-  height: 40px;
-  padding: 0;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  border: 1px solid var(--rule);
-  background: var(--bg);
-  color: var(--mid);
-  cursor: pointer;
-  z-index: 50;
-  transition: color .15s ease, border-color .15s ease, background-color .2s ease;
-}
-.theme-toggle:hover {
-  color: var(--accent);
-  border-color: var(--accent);
-}
-.theme-toggle svg {
-  width: 19px;
-  height: 19px;
-  display: none;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.7;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-:root[data-theme="light"] .ico-moon { display: block; }
-:root[data-theme="dark"] .ico-sun { display: block; }
-
 /* ---------- sections ---------- */
 
 section { margin-bottom: 40px; }
