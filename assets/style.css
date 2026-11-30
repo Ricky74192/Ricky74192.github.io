@@ -24,6 +24,24 @@
   }
 }
 
+:root[data-theme="dark"] {
+  --bg: #14161a;
+  --text: #eae9e4;
+  --mid: #b6b8b2;
+  --dim: #8a8c86;
+  --rule: #2a2e34;
+  --accent: #6cc4a4;
+}
+
+:root[data-theme="light"] {
+  --bg: #ffffff;
+  --text: #1b1b1a;
+  --mid: #4a4a46;
+  --dim: #7b7b72;
+  --rule: #e6e5df;
+  --accent: #0a5c47;
+}
+
 * { box-sizing: border-box; }
 
 html {
@@ -113,17 +131,16 @@ h1 .cn {
   border-radius: 0;
   display: block;
   border: 1px solid var(--rule);
-  filter: grayscale(0);
-  transition: filter .25s ease;
 }
-.photo.is-mono { filter: grayscale(1) contrast(1.02); }
 
-.photo-toggle {
-  position: absolute;
-  right: 6px;
-  bottom: 6px;
-  width: 26px;
-  height: 26px;
+/* ---------- theme toggle ---------- */
+
+.theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 22px;
+  width: 40px;
+  height: 40px;
   padding: 0;
   display: grid;
   place-items: center;
@@ -132,15 +149,25 @@ h1 .cn {
   background: var(--bg);
   color: var(--mid);
   cursor: pointer;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, .12);
-  transition: color .15s ease, border-color .15s ease;
+  z-index: 50;
+  transition: color .15s ease, border-color .15s ease, background-color .2s ease;
 }
-.photo-toggle:hover,
-.photo-toggle[aria-pressed="true"] {
+.theme-toggle:hover {
   color: var(--accent);
   border-color: var(--accent);
 }
-.photo-toggle svg { width: 14px; height: 14px; display: block; }
+.theme-toggle svg {
+  width: 19px;
+  height: 19px;
+  display: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+:root[data-theme="light"] .ico-moon { display: block; }
+:root[data-theme="dark"] .ico-sun { display: block; }
 
 /* ---------- sections ---------- */
 
@@ -262,13 +289,13 @@ footer {
     margin-bottom: 34px;
   }
   .photo { width: 104px; }
-  .photo-toggle { width: 22px; height: 22px; right: 4px; bottom: 4px; }
-  .photo-toggle svg { width: 12px; height: 12px; }
+  .theme-toggle { top: 12px; right: 12px; width: 34px; height: 34px; }
+  .theme-toggle svg { width: 16px; height: 16px; }
   h1 .cn { display: inline; }
   ul.plain li { flex-direction: column; gap: 2px; }
 }
 
 @media print {
-  .photo-toggle { display: none; }
+  .theme-toggle { display: none; }
   .wrap { padding: 0; max-width: none; }
 }

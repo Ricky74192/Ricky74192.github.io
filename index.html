@@ -7,8 +7,26 @@
 <meta name="description" content="Ruiqi Zhang — undergraduate in Software Engineering at Ningxia University, working on 3D point cloud place recognition.">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a5c47'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' fill='%23fff' text-anchor='middle'%3ERZ%3C/text%3E%3C/svg%3E">
+<script>
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem('rz.theme'); } catch (e) {}
+  var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  document.documentElement.setAttribute('data-theme', saved || (dark ? 'dark' : 'light'));
+})();
+</script>
 </head>
 <body>
+
+<button class="theme-toggle" type="button" aria-label="切换明暗主题" title="明暗 / Light &amp; dark">
+  <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true">
+    <circle cx="12" cy="12" r="4.1"/>
+    <path d="M12 2.4v2.1M12 19.5v2.1M4.2 12H2.1M21.9 12h-2.1M6.4 6.4 4.9 4.9M19.1 19.1l-1.5-1.5M6.4 17.6l-1.5 1.5M19.1 4.9l-1.5 1.5"/>
+  </svg>
+  <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M20.8 13.2A8.6 8.6 0 1 1 10.8 3.2a6.8 6.8 0 0 0 10 10z"/>
+  </svg>
+</button>
 
 <main class="wrap">
 
@@ -24,13 +42,7 @@
     </div>
 
     <div class="photo-wrap">
-      <img class="photo" src="assets/avatar.jpg" alt="Ruiqi Zhang" width="140" height="176">
-      <button class="photo-toggle" type="button" aria-pressed="false" aria-label="Toggle black and white photo">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <circle cx="12" cy="12" r="8.6" fill="none" stroke="currentColor" stroke-width="1.7"/>
-          <path d="M12 3.4a8.6 8.6 0 0 1 0 17.2z" fill="currentColor"/>
-        </svg>
-      </button>
+      <img class="photo" src="assets/avatar.jpg?v=2" alt="Ruiqi Zhang" width="140" height="176">
     </div>
   </header>
 
@@ -86,21 +98,20 @@
 
 <script>
 (function () {
-  var btn = document.querySelector('.photo-toggle');
-  var img = document.querySelector('.photo');
-  if (!btn || !img) return;
-  var KEY = 'rz.mono';
-  function apply(on) {
-    img.classList.toggle('is-mono', on);
-    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+  var btn = document.querySelector('.theme-toggle');
+  if (!btn) return;
+  function current() {
+    return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
   }
-  var saved = false;
-  try { saved = localStorage.getItem(KEY) === '1'; } catch (e) {}
-  apply(saved);
+  function set(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+    btn.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
+  }
+  set(current());
   btn.addEventListener('click', function () {
-    var next = !img.classList.contains('is-mono');
-    apply(next);
-    try { localStorage.setItem(KEY, next ? '1' : '0'); } catch (e) {}
+    var next = current() === 'dark' ? 'light' : 'dark';
+    set(next);
+    try { localStorage.setItem('rz.theme', next); } catch (e) {}
   });
 })();
 </script>
