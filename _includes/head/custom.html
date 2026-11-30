@@ -26,7 +26,11 @@
 
 <!-- Photo black-and-white toggle -->
 <style>
-  .author__avatar.rz-avatar-wrap { position: relative; }
+  .rz-photo-wrap {
+    position: relative;
+    display: inline-block;
+    line-height: 0;
+  }
   .rz-photo { transition: filter .25s ease; }
   .rz-photo.is-mono { filter: grayscale(1) contrast(1.02); }
   .rz-mono-toggle {
