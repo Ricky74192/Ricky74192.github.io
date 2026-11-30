@@ -1,0 +1,7 @@
+# local preview artefacts (not published)
+_shot_*.png
+_shot*.py
+shot.py
+shot2.py
+shot3.py
+_frame.html

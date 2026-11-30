@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruiqi Zhang (张睿琦) — 3D Point Cloud Place Recognition</title>
+<meta name="description" content="Ruiqi Zhang is an undergraduate researcher at Ningxia University working on LiDAR place recognition, BEV representation learning, and quantum-inspired point cloud analysis.">
+<meta name="author" content="Ruiqi Zhang">
+<meta property="og:title" content="Ruiqi Zhang (张睿琦)">
+<meta property="og:description" content="Undergraduate researcher · 3D point cloud place recognition · BEV representation learning">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a5c47'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' fill='%23fff' text-anchor='middle'%3ERZ%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">Ruiqi Zhang<span class="cn">张睿琦</span></a>
+    <nav class="top">
+      <a href="#about">About</a>
+      <a href="#news">News</a>
+      <a href="#publications">Publications</a>
+      <a href="#projects">Projects</a>
+      <a href="#awards">Awards</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap hero" id="top">
+  <div class="hero-grid">
+    <div>
+      <h1 class="name">Ruiqi Zhang<span class="cn">张睿琦</span></h1>
+      <p class="role">
+        B.Eng. student in Software Engineering<br>
+        School of Information and Cybersecurity, Ningxia University
+      </p>
+      <p class="tagline">
+        I study how a LiDAR scan can be turned into a representation that is both
+        <em>compact</em> and <em>recognisable</em> — bird's-eye-view (BEV) coding,
+        height partitioning, and geometry-aware descriptors for large-scale place
+        recognition and localisation.
+      </p>
+      <div class="hero-links">
+        <a href="mailto:13994871812@163.com">✉ 13994871812@163.com</a>
+        <a href="https://github.com/Ricky74192" target="_blank" rel="noopener">GitHub</a>
+        <a href="#publications">Publications</a>
+      </div>
+    </div>
+    <div class="badge-initials" aria-hidden="true">RZ</div>
+  </div>
+</div>
+
+<main class="wrap layout">
+
+  <div class="content">
+
+    <section class="block" id="about">
+      <h2 class="sec">About<span class="zh">简介</span></h2>
+      <p>
+        I am an undergraduate in Software Engineering at Ningxia University, working in the
+        Advanced AI Lab of the School of Information and Cybersecurity. My research sits on the
+        representation side of 3D place recognition: given a raw point cloud, what should be
+        kept, at which resolution, and in what coordinate frame, so that two scans of the same
+        place end up close together and two scans of different places do not.
+      </p>
+      <p>
+        Concretely, I have been reproducing and stress-testing the BEVPlace++ family of LiDAR
+        retrieval methods, and building on them with height-sliced BEV coding (HSD-BEV) and a
+        multi-view teacher–student distillation scheme (HERO-BEV). The work asks a deliberately
+        narrow question — whether the gains people attribute to a new backbone are actually
+        coming from the representation — and reports the numbers that survive a controlled
+        re-run rather than the ones that do not.
+      </p>
+      <p>
+        Alongside point clouds, I work on scientific visualisation and figure design, and I hold
+        two accepted conference papers — one as co-first author and one as second author.
+      </p>
+    </section>
+
+    <section class="block" id="news">
+      <h2 class="sec">News<span class="zh">动态</span></h2>
+      <ul class="news">
+        <li>
+          <span class="when">Nov 2026</span>
+          <span>Selected for the <strong>BYD Scholarship</strong> and the <strong>Inamori–Kyocera Western Development Scholarship</strong> for 2026.</span>
+        </li>
+        <li>
+          <span class="when">Oct 2026</span>
+          <span>Received the <strong>First Prize</strong> at the 1st Ningxia University Undergraduate Academic Forum (AI track) for the HERO-BEV work.</span>
+        </li>
+        <li>
+          <span class="when">Oct 2026</span>
+          <span>Paper on boundary supervision for remote-sensing change detection <strong>accepted to CVIP 2026</strong> (co-first author).</span>
+        </li>
+        <li>
+          <span class="when">Jul 2026</span>
+          <span>Paper on auditing expert–crowd elimination mechanisms <strong>accepted to PRCV 2026</strong> (second author).</span>
+        </li>
+        <li>
+          <span class="when">Feb 2026</span>
+          <span>Team <strong>Outstanding Winner</strong>, MCM/ICM 2026 — the competition's highest distinction.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="block" id="publications">
+      <h2 class="sec">Publications<span class="zh">论文</span></h2>
+      <ol class="pubs">
+
+        <li>
+          <p class="pub-title">
+            A Controlled Multi-Metric Evaluation of Auxiliary Boundary Supervision for Remote
+            Sensing Change Detection
+          </p>
+          <p class="pub-authors">
+            <span class="me">Ruiqi Zhang</span><sup>†</sup>, Kai Ma<sup>†</sup>, Jiadong Feng<sup>†</sup>,
+            Libo Liu, Ruonan Zhang<sup>*</sup>
+          </p>
+          <p class="pub-meta">
+            <span class="venue">CVIP 2026</span>
+            <span class="tag">Accepted</span>
+            <span class="tag">Co-first author</span>
+          </p>
+          <p class="pub-note">
+            A controlled re-evaluation of boundary-supervision losses for change detection on
+            LEVIR-CD, isolating which of the reported gains survive once the backbone, the loss
+            weighting and the evaluation protocol are held fixed.
+          </p>
+        </li>
+
+        <li>
+          <p class="pub-title">
+            Bayesian Reconstruction and Posterior-Projection Auditing of Expert–Crowd
+            Elimination Mechanisms
+          </p>
+          <p class="pub-authors">
+            Kai Ma, <span class="me">Ruiqi Zhang</span>, Jiadong Feng, Libo Liu,
+            Ruonan Zhang<sup>*</sup>
+          </p>
+          <p class="pub-meta">
+            <span class="venue">PRCV 2026</span>
+            <span class="tag">Accepted</span>
+            <span class="tag">Paper ID 3154</span>
+          </p>
+          <p class="pub-note">
+            A Bayesian reconstruction of how expert–crowd elimination mechanisms aggregate and
+            discard candidates, together with a posterior-projection audit of the reconstructed
+            model.
+          </p>
+        </li>
+
+      </ol>
+    </section>
+
+    <section class="block" id="projects">
+      <h2 class="sec">Research &amp; Projects<span class="zh">科研与项目</span></h2>
+
+      <div class="item">
+        <div class="item-head">
+          <h3 class="item-title">HERO-BEV — Rethinking BEV representations for LiDAR place recognition</h3>
+          <span class="item-when">2026</span>
+        </div>
+        <p class="item-sub">First author · reproduction study and new representation</p>
+        <p>
+          Reproduced all three BEVPlace++ pipelines from scratch, then separated what their gains
+          actually come from. Introduced height-sliced BEV coding (three bands at 0.5 m / 1.5 m)
+          and a frozen-teacher distillation over four and eight views. Recall@1 moves from
+          97.66 % to 97.09 % while compute drops from 22.84 to 11.44 GFLOPs (−49.9 %) and
+          neural latency from 21.52 ms to 13.43 ms (−37.6 %); distillation recovers 91.5 % of the
+          accuracy lost to the lighter encoder.
+        </p>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3 class="item-title">Smart herbal-medicine dispenser with three-stage verification</h3>
+          <span class="item-when">2025 – present</span>
+        </div>
+        <p class="item-sub">Principal investigator · Provincial Undergraduate Innovation Programme (S202610749183)</p>
+        <p>
+          A Spring Boot + Vue 3 + MySQL + Redis system with a PDA client for hospital pharmacies:
+          herb/packaging/drawer management, scan-to-bind, and three-stage cross-verification to
+          prevent dispensing errors. Rated <em>Excellent</em> in the provincial mid-term review
+          (12 of 184 provincial projects).
+        </p>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3 class="item-title">NingXin — AI-assisted mental health companion</h3>
+          <span class="item-when">2025 – 2026</span>
+        </div>
+        <p class="item-sub">Team member · University-level innovation project</p>
+        <p>
+          Conversational assistant combining LLM dialogue, psychological scales and emotion
+          analysis; contributed the interaction design and the reporting/visualisation layer.
+        </p>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3 class="item-title">laphone — low-latency Android screen mirroring</h3>
+          <span class="item-when">2026 – present</span>
+        </div>
+        <p class="item-sub">Open source · Rust + SDL2 + OpenH264</p>
+        <p>
+          A wired phone-to-PC mirroring tool in the spirit of scrcpy: MediaCodec capture on the
+          device, H.264 over ADB, threaded software decoding with backpressure, and full input
+          mapping. Apache-2.0, at
+          <a href="https://github.com/Ricky74192/laphone" target="_blank" rel="noopener">github.com/Ricky74192/laphone</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="block" id="awards">
+      <h2 class="sec">Honours &amp; Awards<span class="zh">荣誉</span></h2>
+      <ul class="plain">
+        <li>
+          <span class="yr">2026</span>
+          <span><strong>Outstanding Winner</strong>, Mathematical Contest in Modeling / Interdisciplinary Contest in Modeling (MCM/ICM)</span>
+        </li>
+        <li>
+          <span class="yr">2026</span>
+          <span><strong>First Prize</strong>, 1st Ningxia University Undergraduate Academic Forum, AI session</span>
+        </li>
+        <li>
+          <span class="yr">2026</span>
+          <span><strong>Zeng Xianzi Top-Notch Innovation Talent Programme</strong> — one of 18 students selected university-wide (2-year research grant)</span>
+        </li>
+        <li>
+          <span class="yr">2026</span>
+          <span>BYD Scholarship · Inamori–Kyocera Western Development Scholarship</span>
+        </li>
+        <li>
+          <span class="yr">2026</span>
+          <span>Third Prize, China Collegiate Computing Design Competition (Northwest region) · Finalist Award, smart pharmacy track</span>
+        </li>
+        <li>
+          <span class="yr">2025</span>
+          <span>National Third Prize, 15th National Collegiate Market Research and Analysis Competition</span>
+        </li>
+        <li>
+          <span class="yr">2025</span>
+          <span>Regional Third Prize, 3rd OpenAtom Open Source Competition (AI × OpenHarmony)</span>
+        </li>
+        <li>
+          <span class="yr">2024</span>
+          <span>National Endeavor Scholarship · University Third-Class Scholarship</span>
+        </li>
+        <li>
+          <span class="yr">—</span>
+          <span>Four registered Chinese software copyrights (co-inventor)</span>
+        </li>
+      </ul>
+    </section>
+
+  </div>
+
+  <aside>
+
+    <div class="side-block">
+      <h3>Contact</h3>
+      <dl class="kv">
+        <dt>Email</dt>
+        <dd><a href="mailto:13994871812@163.com">13994871812@163.com</a></dd>
+        <dt>GitHub</dt>
+        <dd><a href="https://github.com/Ricky74192" target="_blank" rel="noopener">Ricky74192</a></dd>
+        <dt>Location</dt>
+        <dd>Zhongwei, Ningxia, China</dd>
+      </dl>
+    </div>
+
+    <div class="side-block">
+      <h3>Research interests</h3>
+      <ul>
+        <li>3D point cloud place recognition</li>
+        <li>BEV representation &amp; partitioning</li>
+        <li>Quantum-inspired uncertainty modelling</li>
+        <li>Scientific visualisation &amp; figure design</li>
+      </ul>
+    </div>
+
+    <div class="side-block">
+      <h3>Education</h3>
+      <p>
+        <strong>Ningxia University</strong><br>
+        B.Eng. Software Engineering<br>
+        2024 – 2028 (expected)
+      </p>
+      <p style="margin-top:10px">
+        GPA 3.70 / 4.00<br>
+        Major rank 3 / 180<br>
+        Track rank 1 / 136 (2025–26)
+      </p>
+    </div>
+
+    <div class="side-block">
+      <h3>Toolbox</h3>
+      <ul>
+        <li>Python · PyTorch · Open3D</li>
+        <li>C/C++ · Java · Rust</li>
+        <li>Spring Boot · Vue 3 · MySQL</li>
+        <li>LaTeX · TikZ · Origin</li>
+      </ul>
+    </div>
+
+  </aside>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Ruiqi Zhang · 张睿琦</span>
+    <span>Last updated November 2026</span>
+  </div>
+</footer>
+
+</body>
+</html>
