@@ -121,8 +121,8 @@ nav.top a:hover { color: var(--accent); }
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1fr 176px;
-  gap: 44px;
+  grid-template-columns: minmax(0, 1fr) 244px;
+  gap: 56px;
   align-items: start;
 }
 
@@ -188,14 +188,12 @@ h1.name .cn {
 }
 
 .badge-photo {
-  width: 176px;
-  height: 176px;
-  border-radius: 50%;
-  object-fit: cover;
-  object-position: 50% 42%;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
   display: block;
   border: 1px solid var(--rule);
-  box-shadow: 0 1px 2px rgba(0, 0, 0, .05);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .07);
 }
 
 /* ---------------- layout ---------------- */
@@ -460,7 +458,7 @@ footer .wrap {
   .hero { padding-block: 40px 30px; }
   .hero-grid { grid-template-columns: 1fr; }
   .badge-photo {
-    width: 96px; height: 96px;
+    width: 96px; height: auto;
     order: -1;
     margin-bottom: 2px;
   }
@@ -468,7 +466,7 @@ footer .wrap {
 
 @media (max-width: 520px) {
   .wrap { padding: 0 20px; }
-  .badge-photo { width: 84px; height: 84px; }
+  .badge-photo { width: 84px; height: auto; }
   .hero { padding-block: 30px 34px; }
   .hero-links a { font-size: 12.5px; padding: 5px 10px; }
   .header-inner { padding-block: 13px 11px; }
