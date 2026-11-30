@@ -30,4 +30,5 @@ Alongside point clouds, I work on scientific visualisation and figure design. I 
 
 ## Contact
 
-Email: [13994871812@163.com](mailto:13994871812@163.com) | GitHub: [Ricky74192](https://github.com/Ricky74192)
+- Email: [13994871812@163.com](mailto:13994871812@163.com)
+- GitHub: [Ricky74192](https://github.com/Ricky74192)

@@ -3,9 +3,9 @@ title: "Bayesian Reconstruction and Posterior-Projection Auditing of Expert-Crow
 collection: publications
 category: conferences
 permalink: /publication/2026-prcv-bayesian-auditing
-excerpt: 'A Bayesian reconstruction of how expert-crowd elimination mechanisms aggregate and discard candidates, together with a posterior-projection audit of the reconstructed model.'
+excerpt: 'Second author. A Bayesian reconstruction of how expert-crowd elimination mechanisms aggregate and discard candidates, together with a posterior-projection audit of the reconstructed model.'
 date: 2026-07-19
-venue: 'PRCV 2026'
+venue: 'PRCV'
 paperurl:
 citation: 'Kai Ma, Ruiqi Zhang, Jiadong Feng, Libo Liu, Ruonan Zhang. (2026). &quot;Bayesian Reconstruction and Posterior-Projection Auditing of Expert-Crowd Elimination Mechanisms.&quot; <i>PRCV 2026</i>. Paper ID 3154.'
 ---
