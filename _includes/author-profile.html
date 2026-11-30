@@ -6,12 +6,19 @@
 
 <div itemscope itemtype="http://schema.org/Person">
 
-  <div class="author__avatar">
+  <div class="author__avatar rz-avatar-wrap">
     {% if author.avatar contains "://" %}
-    	<img src="{{ author.avatar }}" alt="{{ author.name }}"  fetchpriority="high" />
+    	<img src="{{ author.avatar }}" class="rz-photo" alt="{{ author.name }}"  fetchpriority="high" />
     {% else %}
-    	<img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}"  fetchpriority="high" />
+    	<img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar rz-photo" alt="{{ author.name }}"  fetchpriority="high" />
     {% endif %}
+    <button class="rz-mono-toggle" type="button" aria-pressed="false"
+            aria-label="Toggle black and white photo" title="黑白 / Colour">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="8.6" fill="none" stroke="currentColor" stroke-width="1.7"/>
+        <path d="M12 3.4a8.6 8.6 0 0 1 0 17.2z" fill="currentColor"/>
+      </svg>
+    </button>
   </div>
 
   <div class="author__content">
