@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruiqi Zhang (张睿琦)</title>
+<meta name="description" content="Ruiqi Zhang — undergraduate in Software Engineering at Ningxia University, working on 3D point cloud place recognition.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a5c47'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' fill='%23fff' text-anchor='middle'%3ERZ%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<main class="wrap">
+
+  <header class="top">
+    <div class="intro">
+      <h1>Ruiqi Zhang<span class="cn">张睿琦</span></h1>
+      <p class="role">Undergraduate in Software Engineering<br>Ningxia University</p>
+      <p class="links">
+        <a href="mailto:13994871812@163.com">13994871812@163.com</a>
+        <span class="sep">·</span>
+        <a href="https://github.com/Ricky74192" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </div>
+
+    <div class="photo-wrap">
+      <img class="photo" src="assets/avatar.jpg" alt="Ruiqi Zhang" width="140" height="186">
+      <button class="photo-toggle" type="button" aria-pressed="false" aria-label="Toggle black and white photo">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="8.6" fill="none" stroke="currentColor" stroke-width="1.7"/>
+          <path d="M12 3.4a8.6 8.6 0 0 1 0 17.2z" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <section>
+    <p>
+      I am an undergraduate in Software Engineering at Ningxia University. My work is on the
+      representation side of 3D place recognition — what a LiDAR scan should keep, at which
+      resolution, so that two scans of the same place end up close together and two scans of
+      different places do not. I have re-evaluated the BEVPlace++ family of retrieval methods
+      and built height-sliced BEV coding and multi-view distillation on top of them.
+    </p>
+  </section>
+
+  <section>
+    <h2>Publications</h2>
+    <ol class="pubs">
+      <li>
+        <span class="ptitle">A Controlled Multi-Metric Evaluation of Auxiliary Boundary Supervision for Remote Sensing Change Detection</span>
+        <span class="pauthors"><b>Ruiqi Zhang</b><sup>†</sup>, Kai Ma<sup>†</sup>, Jiadong Feng<sup>†</sup>, Libo Liu, Ruonan Zhang<sup>*</sup></span>
+        <span class="pvenue">CVIP 2026</span>
+      </li>
+      <li>
+        <span class="ptitle">Bayesian Reconstruction and Posterior-Projection Auditing of Expert–Crowd Elimination Mechanisms</span>
+        <span class="pauthors">Kai Ma, <b>Ruiqi Zhang</b>, Jiadong Feng, Libo Liu, Ruonan Zhang<sup>*</sup></span>
+        <span class="pvenue">PRCV 2026</span>
+      </li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Selected Awards</h2>
+    <ul class="plain">
+      <li>Outstanding Winner, MCM/ICM <span>2026</span></li>
+      <li>First Prize, 1st Ningxia University Undergraduate Academic Forum (AI) <span>2026</span></li>
+      <li>Zeng Xianzi Top-Notch Innovation Talent Programme, one of 18 university-wide <span>2026</span></li>
+      <li>BYD Scholarship · Inamori–Kyocera Western Development Scholarship <span>2026</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <ul class="plain">
+      <li>B.Eng. in Software Engineering, Ningxia University <span>2024 – 2028</span></li>
+      <li>GPA 3.70 / 4.00 · Major rank 3 / 180 <span></span></li>
+    </ul>
+  </section>
+
+  <footer>
+    <span>© 2026 Ruiqi Zhang</span>
+  </footer>
+
+</main>
+
+<script>
+(function () {
+  var btn = document.querySelector('.photo-toggle');
+  var img = document.querySelector('.photo');
+  if (!btn || !img) return;
+  var KEY = 'rz.mono';
+  function apply(on) {
+    img.classList.toggle('is-mono', on);
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+  }
+  var saved = false;
+  try { saved = localStorage.getItem(KEY) === '1'; } catch (e) {}
+  apply(saved);
+  btn.addEventListener('click', function () {
+    var next = !img.classList.contains('is-mono');
+    apply(next);
+    try { localStorage.setItem(KEY, next ? '1' : '0'); } catch (e) {}
+  });
+})();
+</script>
+
+</body>
+</html>
