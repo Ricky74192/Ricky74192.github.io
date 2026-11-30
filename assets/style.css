@@ -188,10 +188,11 @@ h1.name .cn {
 }
 
 .badge-photo {
-  width: 100%;
+  width: 176px;
   height: auto;
   border-radius: 4px;
   display: block;
+  justify-self: start;
   border: 1px solid var(--rule);
   box-shadow: 0 1px 3px rgba(0, 0, 0, .07);
 }
@@ -456,7 +457,7 @@ footer .wrap {
   }
   aside .side-block { margin-bottom: 26px; }
   .hero { padding-block: 40px 30px; }
-  .hero-grid { grid-template-columns: 1fr; }
+  .hero-grid { grid-template-columns: 1fr; gap: 18px; }
   .badge-photo {
     width: 96px; height: auto;
     order: -1;
