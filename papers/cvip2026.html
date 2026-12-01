@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Controlled Multi-Metric Evaluation of Auxiliary Boundary… | Ruiqi Zhang</title>
+<meta name="description" content="We evaluate a training-only auxiliary boundary head for DDLNet on LEVIR-CD, using mask-derived morphological targets and three seeds per configuration">
+<link rel="stylesheet" href="../assets/style.css?v=9">
+<style>
+  .theme-toggle{position:fixed;top:20px;right:22px;width:40px;height:40px;padding:0;display:grid;place-items:center;border-radius:50%;border:1px solid var(--rule,#e6e5df);background:var(--bg,#fff);color:var(--mid,#4a4a46);cursor:pointer;z-index:50;appearance:none;-webkit-appearance:none}
+  .theme-toggle:hover{color:var(--accent,#0a5c47);border-color:var(--accent,#0a5c47)}
+  .theme-toggle svg{width:19px;height:19px;display:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  html[data-theme="light"] .ico-moon{display:block}
+  html[data-theme="dark"] .ico-sun{display:block}
+  @media (max-width:620px){.theme-toggle{top:12px;right:12px;width:34px;height:34px}.theme-toggle svg{width:16px;height:16px}}
+</style>
+<script>
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem('rz.theme'); } catch (e) {}
+  var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  document.documentElement.setAttribute('data-theme', saved || (dark ? 'dark' : 'light'));
+})();
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a5c47'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' fill='%23fff' text-anchor='middle'%3ERZ%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<button class="theme-toggle" type="button" aria-label="切换明暗主题" title="明暗 / Light &amp; dark"
+        onclick="(function(b){var r=document.documentElement;var n=r.getAttribute('data-theme')==='dark'?'light':'dark';r.setAttribute('data-theme',n);b.setAttribute('aria-pressed',n==='dark'?'true':'false');try{localStorage.setItem('rz.theme',n)}catch(e){}})(this)">
+  <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true">
+    <circle cx="12" cy="12" r="4.1"/>
+    <path d="M12 2.4v2.1M12 19.5v2.1M4.2 12H2.1M21.9 12h-2.1M6.4 6.4 4.9 4.9M19.1 19.1l-1.5-1.5M6.4 17.6l-1.5 1.5M19.1 4.9l-1.5 1.5"/>
+  </svg>
+  <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M20.8 13.2A8.6 8.6 0 1 1 10.8 3.2a6.8 6.8 0 0 0 10 10z"/>
+  </svg>
+</button>
+
+<main class="wrap">
+
+  <p class="back"><a href="../">&larr; Ruiqi Zhang</a></p>
+
+  <h1 class="paper-title">A Controlled Multi-Metric Evaluation of Auxiliary Boundary Supervision for Remote Sensing Change Detection</h1>
+  <p class="paper-authors"><b>Ruiqi Zhang</b>, Kai Ma, Jiadong Feng, Libo Liu, Ruonan Zhang</p>
+  <p class="affil">School of Information and Cybersecurity, Ningxia University, Zhongwei 755000, China &nbsp;·&nbsp; School of Information Engineering, Ningxia University, Yinchuan 750021, China</p>
+  <p class="paper-venue">CVIP 2026, accepted. Co-first author.</p>
+
+  <section>
+    <h2>Abstract</h2>
+    <p class="abstract-text">We evaluate a training-only auxiliary boundary head for DDLNet on LEVIR-CD, using mask-derived morphological targets and three seeds per configuration. With shared training settings and validation-only checkpoint selection, we obtain identical mean Change F1 (0.9036) and Boundary F1 (0.7227) to four decimals. Tile-based and joint scene-and-seed bootstrap intervals span zero across the reported metrics. An earlier comparison changed FCRA together with boundary supervision and used test-guided selection, so its gains cannot isolate the boundary objective. We distinguish those historical illustrations from matched evidence and report finite-contour subsets explicitly. The result is limited to this DDLNet configuration and loss weight: it neither establishes equivalence nor rules out benefits in other settings.</p>
+    <p class="keywords">auxiliary loss · boundary supervision · change detection · geometric evaluation · remote sensing</p>
+  </section>
+
+  <section>
+    <h2>Paper</h2>
+    <p class="pdf-actions">
+      <a class="btn" href="cvip2026-boundary-supervision.pdf" target="_blank" rel="noopener">Open PDF in new tab</a>
+      <a class="btn" href="cvip2026-boundary-supervision.pdf" download>Download PDF</a>
+    </p>
+    <iframe class="pdf-frame" src="cvip2026-boundary-supervision.pdf" title="PDF preview" loading="lazy"></iframe>
+    <p class="pdf-hint">If the preview does not load (some mobile browsers block embedded PDFs), use the buttons above.</p>
+  </section>
+
+  <footer>
+    <span>© 2026 Ruiqi Zhang</span>
+  </footer>
+
+</main>
+
+</body>
+</html>

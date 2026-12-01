@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bayesian Reconstruction and Posterior-Projection Auditing of… | Ruiqi Zhang</title>
+<meta name="description" content="Expert–crowd elimination systems combine public expert scores with hidden audience preferences, making post-hoc mechanism analysis difficult. We formu">
+<link rel="stylesheet" href="../assets/style.css?v=9">
+<style>
+  .theme-toggle{position:fixed;top:20px;right:22px;width:40px;height:40px;padding:0;display:grid;place-items:center;border-radius:50%;border:1px solid var(--rule,#e6e5df);background:var(--bg,#fff);color:var(--mid,#4a4a46);cursor:pointer;z-index:50;appearance:none;-webkit-appearance:none}
+  .theme-toggle:hover{color:var(--accent,#0a5c47);border-color:var(--accent,#0a5c47)}
+  .theme-toggle svg{width:19px;height:19px;display:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  html[data-theme="light"] .ico-moon{display:block}
+  html[data-theme="dark"] .ico-sun{display:block}
+  @media (max-width:620px){.theme-toggle{top:12px;right:12px;width:34px;height:34px}.theme-toggle svg{width:16px;height:16px}}
+</style>
+<script>
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem('rz.theme'); } catch (e) {}
+  var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  document.documentElement.setAttribute('data-theme', saved || (dark ? 'dark' : 'light'));
+})();
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a5c47'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' fill='%23fff' text-anchor='middle'%3ERZ%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<button class="theme-toggle" type="button" aria-label="切换明暗主题" title="明暗 / Light &amp; dark"
+        onclick="(function(b){var r=document.documentElement;var n=r.getAttribute('data-theme')==='dark'?'light':'dark';r.setAttribute('data-theme',n);b.setAttribute('aria-pressed',n==='dark'?'true':'false');try{localStorage.setItem('rz.theme',n)}catch(e){}})(this)">
+  <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true">
+    <circle cx="12" cy="12" r="4.1"/>
+    <path d="M12 2.4v2.1M12 19.5v2.1M4.2 12H2.1M21.9 12h-2.1M6.4 6.4 4.9 4.9M19.1 19.1l-1.5-1.5M6.4 17.6l-1.5 1.5M19.1 4.9l-1.5 1.5"/>
+  </svg>
+  <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M20.8 13.2A8.6 8.6 0 1 1 10.8 3.2a6.8 6.8 0 0 0 10 10z"/>
+  </svg>
+</button>
+
+<main class="wrap">
+
+  <p class="back"><a href="../">&larr; Ruiqi Zhang</a></p>
+
+  <h1 class="paper-title">Bayesian Reconstruction and Posterior-Projection Auditing of Expert–Crowd Elimination Mechanisms</h1>
+  <p class="paper-authors">Kai Ma, <b>Ruiqi Zhang</b>, Jiadong Feng, Libo Liu, Ruonan Zhang</p>
+  <p class="affil">School of Information and Cybersecurity, Ningxia University, Zhongwei, China &nbsp;·&nbsp; School of Information Engineering, Ningxia University, Yinchuan, China</p>
+  <p class="paper-venue">PRCV 2026, accepted. Second author.</p>
+
+  <section>
+    <h2>Abstract</h2>
+    <p class="abstract-text">Expert–crowd elimination systems combine public expert scores with hidden audience preferences, making post-hoc mechanism analysis difficult. We formulate this setting as a human-centered pattern-analysis problem: infer feasible posterior fan shares, audit rule-induced changes, analyze expert–fan discrepancy, and test a dynamic scoring protocol. The method treats fan votes as constrained latent variables on a simplex and uses Bayesian fusion with Hidden Markov Model (HMM) smoothing to obtain posterior samples consistent with historical eliminations. A projection-form notation is used only as a compact description of classical rule-conditioned posterior filtering. Across 264 observed elimination rounds from 34 seasons, a four-way ablation shows that metadata and HMM priors reduce the mean 95% credible-interval width from 0.372 to 0.229 and increase the Fan-Share Confidence Index (FSCI) from 0.628 to 0.771. Order Agreement Score (OAS) and mean rank displacement (MRD) remain nearly unchanged, confirming that the historical rule constraint, rather than the prior, drives survival consistency. Counterfactual replay shows that rank and percentage rules alter an average of 2.42 elimination weeks per season, with nonzero changes in 29 of 33 evaluated seasons. The Signal-to-Noise Adaptive Protocol (SNAP) reallocates expert and crowd weights according to posterior uncertainty.</p>
+    <p class="keywords">pattern analysis · mechanism audit · Bayesian fusion · preference learning · fairness</p>
+  </section>
+
+  <section>
+    <h2>Paper</h2>
+    <p class="pdf-actions">
+      <a class="btn" href="prcv2026-bayesian-auditing.pdf" target="_blank" rel="noopener">Open PDF in new tab</a>
+      <a class="btn" href="prcv2026-bayesian-auditing.pdf" download>Download PDF</a>
+    </p>
+    <iframe class="pdf-frame" src="prcv2026-bayesian-auditing.pdf" title="PDF preview" loading="lazy"></iframe>
+    <p class="pdf-hint">If the preview does not load (some mobile browsers block embedded PDFs), use the buttons above.</p>
+  </section>
+
+  <footer>
+    <span>© 2026 Ruiqi Zhang</span>
+  </footer>
+
+</main>
+
+</body>
+</html>
